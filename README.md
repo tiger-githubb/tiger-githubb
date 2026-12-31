@@ -6,7 +6,7 @@ I design and build web, mobile and AI products for companies, and get AI-generat
 **Now**
 
 - [Tablo](https://www.tablo-app.com) · financial management, on web and mobile
-- [Ari](https://github.com/tiger-githubb/ari-personal-assistant) · a Mac assistant that turns voice into tasks, ideas and memory, on device
+- [Ari](https://ari.aristidekarbou.me) · a Mac assistant that turns voice into tasks, ideas and memory, on device
 - [OpenVolt](https://github.com/tiger-githubb/OpenVolt) · an open-source power outage map, starting with Togo *(early stage)*
 
 **How I work**
